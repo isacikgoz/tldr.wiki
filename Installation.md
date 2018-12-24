@@ -11,14 +11,12 @@ tar -xzf tldr_0.2.1_darwin_amd64.tar.gz
 
 ### Linux
 ```bash
-wget https://github.com/isacikgoz/tldr/releases/download/v.0.2.1/tldr_0.2.1_linux_amd64.tar.gz
+curl -OL https://github.com/isacikgoz/tldr/releases/download/v.0.2.1/tldr_0.2.1_linux_amd64.tar.gz
 tar xzf tldr_0.2.1_linux_amd64.tar.gz
 ```
 
 ### After that please put executable to your `PATH`:
-```bash
-chmod +x tldr # if necessary
-```
+*`chmod +x tldr` if necessary
 ```bash
 sudo mv tldr /usr/local/bin
 ```
