@@ -5,8 +5,8 @@ Download the latest binary from [Release Page](https://github.com/isacikgoz/tldr
 
 ### macOS (darwin)
 ```bash
-wget https://github.com/isacikgoz/tldr/releases/download/v.0.2.1/tldr_0.2.1_darwin_amd64.tar.gz
-tar xzf tldr_0.2.1_darwin_amd64.tar.gz
+curl -OL https://github.com/isacikgoz/tldr/releases/download/v.0.2.1/tldr_0.2.1_darwin_amd64.tar.gz  
+tar -xzf tldr_0.2.1_darwin_amd64.tar.gz  
 ```
 
 ### Linux
