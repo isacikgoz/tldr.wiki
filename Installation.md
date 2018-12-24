@@ -17,7 +17,9 @@ tar xzf tldr_0.2.1_linux_amd64.tar.gz
 
 ### After that please put executable to your `PATH`:
 ```bash
-chmod +x tldr
+chmod +x tldr # if necessary
+```
+```bash
 sudo mv ./tldr /usr/local/bin/tldr
 ```
 
