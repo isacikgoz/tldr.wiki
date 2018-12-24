@@ -20,7 +20,7 @@ tar xzf tldr_0.2.1_linux_amd64.tar.gz
 chmod +x tldr # if necessary
 ```
 ```bash
-sudo mv ./tldr /usr/local/bin/tldr
+sudo mv tldr /usr/local/bin/tldr
 ```
 
 ## Source Build
