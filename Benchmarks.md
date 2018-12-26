@@ -2,7 +2,7 @@ Benchmarks of 5 fastest tldr clients:
 
 | benchmarking                    | Go       | C++      | Rust     | bash     | node     |
 |---------------------------------|----------|----------|----------|----------|----------|
-| time                            | 5.273 ms | 6.468 ms | 11.59 ms | 77.13 ms | 415.9 ms |
+| response time                   | 5.273 ms | 6.468 ms | 11.59 ms | 77.13 ms | 415.9 ms |
 |                                 | 0.973 R² | 0.937 R² | 0.971 R² | 0.815 R² | 0.997 R² |
 | mean                            | 6.247 ms | 5.889 ms | 11.39 ms | 59.26 ms | 396.1 ms |
 | std dev                         | 1.203 ms | 930.1 μs | 1.170 ms | 17.87 ms | 15.89 ms | 
